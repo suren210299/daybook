@@ -13,7 +13,7 @@ Daybook helps people record daily expenses in a simple and private way, while gi
   - profile name,
   - settings (currency, monthly budget, categories),
   - expenses.
-- Cannot access admin pages.
+- Cannot access admin pages.  
 
 ### 2.2 Admin User
 

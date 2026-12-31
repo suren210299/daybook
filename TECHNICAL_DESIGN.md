@@ -9,7 +9,7 @@ Daybook is a daily expense tracker where:
 - approved users can manage only their own settings and expenses,
 - admins manage account access (approve/block/promote) but **cannot** read other users’ expenses.
 
-The design intentionally pushes privacy and authorization into the database (RLS + functions), with the FastAPI service acting as a thin, validated API layer.
+The design intentionally pushes privacy and authorization into the database (RLS + functions), with the FastAPI service acting as a thin, validated API layer.  
 
 ## 2) System architecture
 
